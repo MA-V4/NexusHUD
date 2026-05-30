@@ -1,6 +1,6 @@
 # ⬡ NEXUS HUD
 
-> A high-tech, terminal-inspired Rainmeter skin suite for Windows — featuring a live clock, real-time weather, and media controls with a dark HUD aesthetic.
+> A high-tech, terminal-inspired Rainmeter skin suite for Windows -featuring a live clock, real-time weather, and media controls with a dark HUD aesthetic.
 
 ![preview](preview.png)
 
@@ -12,11 +12,11 @@
 |---|---|
 | `Clock` | Live time and date in monospace HUD style |
 | `Weather` | Real-time conditions via OpenWeatherMap API |
-| `Music` | Now Playing — works with Spotify, foobar2000, AIMP, WMP |
+| `Music` | Now Playing -works with Spotify, foobar2000, AIMP, WMP |
 
 - ⚡ Animated equalizer bars on the music panel  
 - 🎨 Fully themeable via a single `Variables.inc` file  
-- 🧩 Modular — use any combination of panels independently  
+- 🧩 Modular -use any combination of panels independently  
 - 🪟 Drag-and-snap desktop positioning  
 
 ---
@@ -31,12 +31,12 @@
 
 ## Installation
 
-### Option A — Easy install (`.rmskin`)
+### Option A -Easy install (`.rmskin`)
 1. Download `NexusHUD.rmskin` from [Releases](../../releases)
 2. Double-click to install via the Rainmeter Skin Installer
 3. Right-click the Rainmeter tray icon → **Layouts → NexusHUD**
 
-### Option B — Manual
+### Option B -Manual
 1. Clone or download this repo
 2. Copy the `NexusHUD/` folder to your Rainmeter skins directory:
    ```
@@ -70,7 +70,7 @@ WeatherUnit=metric
 
 To change accent colour, modify:
 ```ini
-AccentColor=FF00FFB4   ; ARGB — default is cyan-green
+AccentColor=FF00FFB4   ; ARGB -default is cyan-green
 ```
 
 ---
@@ -86,7 +86,7 @@ PlayerName=foobar2000
 ```
 
 ### Panel positions
-Drag any panel on your desktop while Rainmeter is running — positions auto-save. Or edit `NexusHUD.layout` directly.
+Drag any panel on your desktop while Rainmeter is running -positions auto-save. Or edit `NexusHUD.layout` directly.
 
 ---
 
