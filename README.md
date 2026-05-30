@@ -131,7 +131,7 @@ Pull requests are welcome! If you make a cool colour variant or new panel, open 
 
 ## License
 
-MIT © [YourGitHubName](https://github.com/YourGitHubName)
+MIT © [YourGitHubName](https://github.com/MA-V4)
 
 ---
 
